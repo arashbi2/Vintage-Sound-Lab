@@ -1,0 +1,6 @@
+{
+  "name": "Vintage Sound Lab",
+  "description": "Transform your favorite music into classic retro formats, simulating high-fidelity vintage radio stations and telephone speakers using physical Web Audio filters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
